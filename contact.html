@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — AtelierTech</title>
+  <meta name="description" content="Contactez AtelierTech pour un dépôt d'appareil ou une demande de devis à Libreville.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">atelier<span>Tech</span></a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Contact</p>
+          <h1>Parlons de votre appareil</h1>
+          <p>Réponse sous 24h ouvrées. Pour une urgence, appelez-nous directement.</p>
+        </div>
+
+        <div class="contact-layout">
+
+          <div>
+            <dl class="info-list">
+              <div>
+                <dt>Adresse</dt>
+                <dd>Quartier Nombakélé, Libreville, Gabon</dd>
+              </div>
+              <div>
+                <dt>Téléphone</dt>
+                <dd>+241 74 00 00 00</dd>
+              </div>
+              <div>
+                <dt>E-mail</dt>
+                <dd>contact@ateliertech.ga</dd>
+              </div>
+              <div>
+                <dt>Horaires</dt>
+                <dd>Lun–Ven : 8h–18h · Sam : 9h–13h</dd>
+              </div>
+            </dl>
+          </div>
+
+          <form action="#" method="post" novalidate>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="nom">Nom complet <span class="req">*</span></label>
+                <input type="text" id="nom" name="nom" required minlength="2" autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="telephone">Téléphone <span class="req">*</span></label>
+                <input type="tel" id="telephone" name="telephone" required
+                       pattern="^\+?[0-9 ]{8,15}$" placeholder="+241 74 00 00 00" autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="email">E-mail <span class="req">*</span></label>
+                <input type="email" id="email" name="email" required autocomplete="email">
+              </div>
+              <div class="field">
+                <label for="sujet">Sujet <span class="req">*</span></label>
+                <select id="sujet" name="sujet" required>
+                  <option value="" selected disabled>Choisir un sujet</option>
+                  <option value="smartphone">Réparation smartphone</option>
+                  <option value="ordinateur">Réparation ordinateur</option>
+                  <option value="reseau">Installation réseau</option>
+                  <option value="formation">Formation IT</option>
+                  <option value="autre">Autre demande</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="rdv">Date souhaitée</label>
+              <input type="date" id="rdv" name="rdv">
+            </div>
+
+            <div class="field">
+              <label for="message">Décrivez la panne ou la demande <span class="req">*</span></label>
+              <textarea id="message" name="message" required minlength="10"
+                        placeholder="Ex : l'écran de mon téléphone ne s'allume plus depuis une chute…"></textarea>
+            </div>
+
+            <div class="field checkbox-field">
+              <input type="checkbox" id="consentement" name="consentement" required>
+              <label for="consentement">J'accepte d'être recontacté(e) au sujet de ma demande. <span class="req">*</span></label>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Envoyer la demande</button>
+            <p class="form-note">Les champs marqués d'un astérisque (*) sont obligatoires.</p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span class="logo">atelier<span>Tech</span></span>
+      <small>&copy; 2026 AtelierTech — Libreville, Gabon</small>
+    </div>
+  </footer>
+
+</body>
+</html>
